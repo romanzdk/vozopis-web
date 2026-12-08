@@ -7,14 +7,20 @@ Prezentační web služby **Vozopis – elektronická servisní kniha**. Statick
 - `podminky.html` a `ochrana-udaju.html` – právní stránky
 - `404.html` – stránka pro neexistující adresy (GitHub Pages ji použije sám)
 - `assets/style.css` – vzhled
-- `assets/fonts/` – Barlow a Barlow Condensed (stejné jako v aplikaci) hostované lokálně, takže se nic nenačítá od Googlu a web nepotřebuje cookie lištu
+- `assets/fonts/` – Barlow a Barlow Condensed (stejné jako v aplikaci) hostované lokálně, takže se nic nenačítá od Googlu a web nepotřebuje cookie lištu; licence SIL OFL 1.1 je v `assets/fonts/OFL.txt`
 - `assets/og.png` – náhled pro sdílení na sociálních sítích
 - `assets/favicon.svg` a `apple-touch-icon.png` – ikony
 - `.github/workflows/uptime.yml` – kontrola dostupnosti každých 10 minut (vozopis.cz, `/healthz` ostré aplikace a dema)
 - Návštěvnost měří GoatCounter (skript z `gc.zgo.at` se SRI hashem, bez cookies) a každá stránka má CSP v `<meta>`. Při změně verze skriptu přepočítejte SRI hash ve všech stránkách.
 - `robots.txt` a `sitemap.xml` – pro vyhledávače. Když přidáte novou stránku, doplňte ji do mapy a upravte `lastmod`
 
-Lokálně: otevřete `index.html` v prohlížeči.
+## Vývoj a nasazení
+
+Web nemá build krok, závislosti ani testy – nasazuje se jako statické soubory.
+
+- Náhled lokálně: `python3 -m http.server 8000` v kořeni repozitáře a otevřít <http://localhost:8000>, nebo rovnou otevřít `index.html` v prohlížeči.
+- Kontrola před commitem: projít změněné stránky v prohlížeči (desktop i mobil), ověřit odkazy a konzoli.
+- Nasazení: push do `main`. GitHub Pages publikuje obsah větve automaticky (soubor `.nojekyll` vypíná Jekyll, `CNAME` drží doménu).
 
 ## Licence
 
