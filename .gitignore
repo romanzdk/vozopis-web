@@ -1,0 +1,10 @@
+# OS a editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Lokální náhled a pomocné soubory
+*.log
+node_modules/
