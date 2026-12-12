@@ -11,6 +11,7 @@ Prezentační web služby **Vozopis – elektronická servisní kniha**. Statick
 - `assets/og.png` – náhled pro sdílení na sociálních sítích
 - `assets/favicon.svg` a `apple-touch-icon.png` – ikony
 - `.github/workflows/uptime.yml` – kontrola dostupnosti každých 10 minut (vozopis.cz, `/healthz` ostré aplikace a dema)
+- `.github/workflows/check-links.yml` – offline kontrola interních odkazů a kotev v HTML při PR (`python3 .github/scripts/check_links.py`)
 - Návštěvnost měří GoatCounter (skript z `gc.zgo.at` se SRI hashem, bez cookies) a každá stránka má CSP v `<meta>`. Při změně verze skriptu přepočítejte SRI hash ve všech stránkách.
 - `robots.txt` a `sitemap.xml` – pro vyhledávače. Když přidáte novou stránku, doplňte ji do mapy a upravte `lastmod`
 
