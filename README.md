@@ -29,13 +29,12 @@ Všechna práva vyhrazena, žádné další použití bez písemného souhlasu. 
 
 ## Seznam servisů
 
-Sekce „Najít servis“ načítá živý seznam z ostré aplikace: `https://muj.vozopis.cz/autoservisy.json` (konstanta `DIR_URL` v `index.html`). Dokud je seznam prázdný, sekce i odkazy na ni jsou skryté. Objeví se samy s prvním servisem, který souhlasí se zveřejněním.
+Sekce „Najít servis“ je skrytá, dokud neběží ostrá aplikace. Dřív ji plnil skript z `https://muj.vozopis.cz/autoservisy.json` (viz git historie `index.html`).
 
 ## Podmínky a ochrana údajů
 
 `podminky.html` je vygenerovaná kopie návrhů z repa aplikace (`docs/pravni/*.md`, bez poznámek pro advokáta). Po změně podmínek ji vygenerujte znovu stejným postupem (Markdown → HTML) a commitněte. `ochrana-udaju.html` se píše ručně a má odpovídat stránce Ochrana osobních údajů v aplikaci.
 
-## Kontaktní formulář
+## Kontakt
 
-Formulář v sekci Kontakt odesílá zprávy do ostré aplikace (`https://muj.vozopis.cz/api/kontakt/`, atribut `data-endpoint`). Zprávy jsou v administraci aplikace, provozovatel dostane e-mail s odkazem (bez obsahu zprávy). Když odeslání selže, formulář nabídne e-mail.
-
+Ostrá aplikace je od 17. 12. 2026 vypnutá a `muj.vozopis.cz` přesměrovává na ukázku. Kontakt je jen e-mailem na kontakt@vozopis.cz. Formulář posílající zprávy do aplikace je v git historii `index.html`.
