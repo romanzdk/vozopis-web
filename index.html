@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://vozopis.goatcounter.com; font-src 'self'; connect-src 'self' https://muj.vozopis.cz https://vozopis.goatcounter.com; form-action 'self' https://muj.vozopis.cz; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://vozopis.goatcounter.com; font-src 'self'; connect-src 'self' https://vozopis.goatcounter.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
   <title>Elektronická servisní kniha pro autoservisy – Vozopis</title>
   <meta name="description" content="Elektronická servisní kniha pro nezávislé autoservisy. Zapište servis k VIN za minutu, zákazník dostane historii auta s QR kódem. 69 Kč za zápis, první měsíc zdarma.">
   <meta name="seznam-wmt" content="udzOZ62JPXvHCXCHGnqssw8rK8I8wcon">
@@ -197,7 +197,7 @@
         <a href="#najit-servis" class="needs-dir" hidden>Najít servis</a>
         <a href="#cenik">Ceník</a>
         <a href="#faq">Otázky</a>
-        <a href="https://muj.vozopis.cz/prihlaseni/">Přihlásit</a>
+        <a href="https://demo.vozopis.cz/prihlaseni/">Ukázka</a>
       </div>
       <a class="btn btn-primary" href="#kontakt">Chci Vozopis do servisu</a>
       <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -218,7 +218,7 @@
         <a class="btn btn-primary" href="#servisy"><svg aria-hidden="true"><use href="#i-wrench"/></svg>Jsem servis</a>
         <a class="btn btn-ghost" href="#majitele"><svg aria-hidden="true"><use href="#i-car"/></svg>Mám auto</a>
         <a class="btn btn-ghost" href="https://demo.vozopis.cz/prihlaseni/"><svg aria-hidden="true"><use href="#i-gauge"/></svg>Vyzkoušet aplikaci</a>
-        <a class="btn btn-ghost" href="https://muj.vozopis.cz/registrace/">Registrovat servis</a>
+        <a class="btn btn-ghost" href="mailto:kontakt@vozopis.cz?subject=Chci%20Vozopis%20do%20servisu">Napište nám</a>
         <a class="btn btn-ghost needs-dir" href="#najit-servis" hidden><svg aria-hidden="true"><use href="#i-search"/></svg>Seznam servisů</a>
       </div>
       <p class="hero-owner"><b>Máte auto?</b> Kupujícímu ukážete servisní historii. U&nbsp;každého zápisu vidí, který servis ho pořídil. <a href="#majitele">Jak na to&nbsp;→</a></p>
@@ -377,7 +377,7 @@
       <p class="eyebrow">Pro majitele aut</p>
       <h2 id="own-title">Zvyšte hodnotu svého auta.</h2>
       <p class="lead">S&nbsp;Vozopisem kupujícímu ukážete servisní historii. U&nbsp;každého zápisu vidí, který servis ho pořídil, a stav kilometrů. Papírová knížka se může ztratit a razítko je snadné napodobit.</p>
-      <p style="display:flex;flex-wrap:wrap;gap:.6rem"><a class="btn btn-primary" href="https://muj.vozopis.cz/historie/">Moje auto – historie</a><a class="btn btn-dark" href="https://demo.vozopis.cz/prihlaseni/">Vyzkoušet ukázku</a></p>
+      <p style="display:flex;flex-wrap:wrap;gap:.6rem"><a class="btn btn-primary" href="https://demo.vozopis.cz/prihlaseni/">Vyzkoušet ukázku</a></p>
       <p><a href="pro-majitele.html">Vozopis pro majitele aut: shrnutí na jedné stránce</a></p>
       <ul class="ticks" role="list">
         <li><svg aria-hidden="true"><use href="#i-check"/></svg><div><b>Zápisy zapojených servisů pohromadě u&nbsp;jednoho VIN</b><span>Olej u&nbsp;jednoho, pneu u&nbsp;druhého, i&nbsp;když jezdíte mimo značkový servis.</span></div></li>
@@ -439,7 +439,7 @@
       <p class="eyebrow">Pro kupující ojetin</p>
       <h2 id="buy-title">Kupujete ojetinu? Chtějte po prodávajícím Vozopis.</h2>
       <p class="lead">Zdarma uvidíte, kolik záznamů auto má, jaké práce se dělaly a jaké stavy kilometrů servisy zapsaly. Když zapsané hodnoty na sebe nenavazují, Vozopis to označí.</p>
-      <p style="display:flex;flex-wrap:wrap;gap:.6rem"><a class="btn btn-primary" href="https://muj.vozopis.cz/overeni/">Ověřit vůz</a><a class="btn btn-ghost" href="https://demo.vozopis.cz/prihlaseni/">Vyzkoušet ukázku</a></p>
+      <p style="display:flex;flex-wrap:wrap;gap:.6rem"><a class="btn btn-primary" href="https://demo.vozopis.cz/prihlaseni/">Vyzkoušet ukázku</a></p>
       <p><a href="pro-kupujici.html">Vozopis pro kupující: shrnutí na jedné stránce</a></p>
       <p>Prodávající vám pošle odkaz pro kupující nebo má za oknem kartu s&nbsp;QR kódem. Pokud ověření pro své auto zapnul, stačí vám i VIN a datum první registrace z&nbsp;malého techničáku (řádek B). Bez jeho souhlasu historii podle VIN neukážeme, chráníme tím soukromí majitele. Když zadáte i stav tachometru, porovnáme ho s&nbsp;posledním zápisem.</p>
       <p>Celou historii vám ukáže prodávající, pokud ji má: pošle vám odkaz pro kupující nebo má za oknem kartu s&nbsp;QR kódem. Když ho poslat nechce, je to také odpověď.</p>
@@ -565,7 +565,7 @@
       <details><summary>Kolik stojí zápis pro zákazníka?</summary><p>To je jen na servisu – 100&nbsp;Kč, 300&nbsp;Kč i&nbsp;1&nbsp;000&nbsp;Kč, samostatně nebo jako součást ceny servisu. Vozopis účtuje servisu 69&nbsp;Kč za zápis, první měsíc zdarma.</p></details>
       <details><summary>Proč má majiteli smysl za zápis zaplatit?</summary><p>Cenu zápisu si se servisem domluvíte předem. Při prodeji pak kupujícímu ukážete servisy a kilometry. U&nbsp;každého zápisu vidíte servis a stav kilometrů. Kupující má víc podkladů pro rozhodnutí.</p></details>
       <details><summary>Můj servis do Vozopisu nezapisuje. Co s&nbsp;tím?</summary><p>Řekněte mu o&nbsp;Vozopisu, nebo mu <a href="mailto:?subject=Zapisujete%20do%20Vozopisu%3F&amp;body=Dobr%C3%BD%20den%2C%0A%0Acht%C4%9Bl%28a%29%20bych%20m%C3%ADt%20servisn%C3%AD%20historii%20sv%C3%A9ho%20auta%20v%20elektronick%C3%A9%20servisn%C3%AD%20knize%20Vozopis.%20Servis%20zap%C3%AD%C5%A1e%20opravu%20k%20VIN%20a%20j%C3%A1%20dostanu%20kartu%20s%20QR%20k%C3%B3dem.%20Hod%C3%AD%20se%20mi%20to%20i%20p%C5%99i%20prodeji%20auta.%0A%0APro%20servis%20je%20Vozopis%20prvn%C3%AD%20m%C4%9Bs%C3%ADc%20zdarma%3A%20https%3A%2F%2Fvozopis.cz%2F%23servisy%0A%0AD%C4%9Bkuji">pošlete připravený e-mail</a>. Servisy nejvíc přesvědčí, když se ptají sami zákazníci. Pro servis je Vozopis první měsíc zdarma.</p></details>
-      <details><summary>Kdy to spustíte?</summary><p>Aplikace je hotová a teď hledáme první servisy, které ji vyzkouší v&nbsp;provozu. Vyzkoušet si ji můžete hned v&nbsp;<a href="https://demo.vozopis.cz/prihlaseni/">ukázkové verzi</a> – bez registrace, s&nbsp;vymyšlenými auty, zkušební zápisy se neukládají. Odkaz na kontakt v&nbsp;demu vede do běžného formuláře Vozopisu. Ozvěte se a ukážeme vám ji.</p></details>
+      <details><summary>Kdy to spustíte?</summary><p>Aplikace je hotová a teď hledáme první servisy, které ji vyzkouší v&nbsp;provozu. Vyzkoušet si ji můžete hned v&nbsp;<a href="https://demo.vozopis.cz/prihlaseni/">ukázkové verzi</a> – bez registrace, s&nbsp;vymyšlenými auty, zkušební zápisy se neukládají. Ozvěte se a ukážeme vám ji.</p></details>
     </div>
   </div>
 </section>
@@ -579,17 +579,6 @@
         <p style="margin-top:.8rem">Nebo si Vozopis nejdřív <a href="https://demo.vozopis.cz/prihlaseni/" style="color:#fff">sami vyzkoušejte</a> – bez registrace, jedním klikem, zkušební zápisy se neukládají.</p>
       </div>
       <a id="contact-mail" class="btn btn-primary" href="mailto:kontakt@vozopis.cz?subject=Chci%20Vozopis%20do%20servisu"><svg aria-hidden="true"><use href="#i-mail"/></svg>Napsat e-mail</a>
-      <form id="contact-form" class="contact-form" data-endpoint="https://muj.vozopis.cz/api/kontakt/" hidden>
-        <input type="hidden" name="kind" value="dotaz"><input type="hidden" name="page" value="promo web">
-        <div class="hp" aria-hidden="true"><label>Web <input name="web" tabindex="-1" autocomplete="off"></label></div>
-        <label>Jméno<input name="name" autocomplete="name"></label>
-        <label>E-mail nebo telefon *<input name="contact" required autocomplete="email"></label>
-        <label>Autoservis<input name="workshop_name" autocomplete="organization"></label>
-        <label>Zpráva *<textarea name="text" rows="3" required placeholder="Chci Vozopis vyzkoušet. Ozvěte se mi, prosím."></textarea></label>
-        <button class="btn btn-primary">Odeslat</button>
-        <p class="form-note">Údaje použijeme k&nbsp;odpovědi a ke zlepšení služby, zprávu smažeme 12 měsíců po vyřízení. <a href="ochrana-udaju.html">Ochrana osobních údajů</a></p>
-        <p id="contact-status" class="form-note" role="status"></p>
-      </form>
     </div>
   </div>
 </section>
@@ -639,60 +628,6 @@
   price.addEventListener("input", calc);
   count.addEventListener("input", calc);
   calc();
-</script>
-<script>
-  const DIR_URL = "https://muj.vozopis.cz/autoservisy.json";
-  const norm = s => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "");
-  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
-  function renderDirectory(all) {
-    const list = document.getElementById("dir-list"), q = norm(document.getElementById("dir-q").value);
-    const shown = all.filter(w => !q || [w.name, w.city, w.region, w.postcode].some(v => norm(v).includes(q)));
-    list.replaceChildren();
-    let region = null, grid = null;
-    for (const w of shown) {
-      if (w.region !== region) {
-        region = w.region;
-        list.append(el("h3", "dir-region", region || "Kraj neuveden"));
-        grid = list.appendChild(el("div", "dir-grid"));
-      }
-      const card = grid.appendChild(el("article", "dir-card"));
-      card.append(el("b", null, w.name), el("p", null, w.address));
-      if (w.phone) { const a = el("a", null, w.phone); a.href = "tel:" + w.phone.replace(/\s/g, ""); card.append(a); }
-      const meta = card.appendChild(el("p", "dir-meta", "IČO ověřeno · ve Vozopisu od " + w.since + " · "));
-      const map = meta.appendChild(el("a", null, "Ukázat na mapě"));
-      map.href = "https://mapy.cz/zakladni?q=" + encodeURIComponent(w.name + ", " + w.address);
-      map.target = "_blank"; map.rel = "noopener";
-    }
-    const word = n => n === 1 ? "autoservis" : n >= 2 && n <= 4 ? "autoservisy" : "autoservisů";
-    document.getElementById("dir-status").textContent = !all.length
-      ? "Seznam je zatím prázdný. První servisy se do Vozopisu právě zapojují."
-      : q ? `Nalezeno: ${shown.length} ${word(shown.length)} z ${all.length}.` : `V seznamu je ${all.length} ${word(all.length)}.`;
-    if (!all.length) list.append(el("div", "dir-placeholder", "Tady se objeví autoservisy z celé republiky, seřazené podle krajů."));
-    document.getElementById("dir-empty").hidden = shown.length > 0;
-    document.getElementById("dir-empty-title").textContent = all.length ? "Nic jsme nenašli." : "Zapojují se první servisy.";
-  }
-  fetch(DIR_URL).then(r => r.json()).catch(() => []).then(all => {
-    // An empty list says "nobody uses this"; the section and every link to it appear with the first workshop.
-    if (all.length) document.querySelectorAll(".needs-dir").forEach(e => { e.hidden = false; });
-    document.getElementById("dir-q").addEventListener("input", () => renderDirectory(all));
-    renderDirectory(all);
-  });
-  const cf = document.getElementById("contact-form");
-  if (cf.dataset.endpoint) { cf.hidden = false; document.getElementById("contact-mail").hidden = true; }
-  cf.addEventListener("submit", async e => {
-    e.preventDefault();
-    const status = document.getElementById("contact-status"), btn = cf.querySelector("button");
-    btn.disabled = true; status.textContent = "Odesílám…";
-    try {
-      const r = await fetch(cf.dataset.endpoint, { method: "POST", body: new FormData(cf) });
-      if (r.ok) { cf.reset(); status.textContent = "Díky! Zprávu jsme dostali a brzy se vám ozveme."; }
-      else status.textContent = r.status === 429 ? "Příliš mnoho zpráv za hodinu. Zkuste to později."
-        : r.status >= 500 ? "Zprávu se nepodařilo odeslat. Napište nám prosím na kontakt@vozopis.cz."
-        : "Zkontrolujte kontakt a zprávu.";
-    } catch {
-      status.textContent = "Zprávu se nepodařilo odeslat. Napište nám prosím na kontakt@vozopis.cz.";
-    } finally { btn.disabled = false; }
-  });
 </script>
 </body>
 </html>

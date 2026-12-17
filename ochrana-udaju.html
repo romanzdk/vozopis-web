@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://vozopis.goatcounter.com; font-src 'self'; connect-src 'self' https://muj.vozopis.cz https://vozopis.goatcounter.com; form-action 'self' https://muj.vozopis.cz; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://vozopis.goatcounter.com; font-src 'self'; connect-src 'self' https://vozopis.goatcounter.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
   <meta name="description" content="Jak Vozopis zpracovává osobní údaje servisů, majitelů aut a návštěvníků webu.">
   <title>Ochrana osobních údajů – Vozopis</title>
   <meta name="theme-color" content="#17191c">
@@ -26,7 +26,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="./"><span class="brand-mark">Vozopis</span><span class="brand-name">Elektronická servisní kniha</span></a>
-    <nav class="nav" aria-label="Hlavní menu"><a href="./">← Zpět na hlavní stránku</a><a href="https://muj.vozopis.cz/prihlaseni/">Přihlásit</a></nav>
+    <nav class="nav" aria-label="Hlavní menu"><a href="./">← Zpět na hlavní stránku</a><a href="https://demo.vozopis.cz/prihlaseni/">Ukázka</a></nav>
   </div>
 </header>
 <main id="top" tabindex="-1" class="doc wrap">
@@ -37,11 +37,10 @@
 
 <h2>Tento web</h2>
 <ul>
-  <li>Tento web (vozopis.cz) nepoužívá cookies ani reklamu. Cookies aplikace muj.vozopis.cz popisujeme níže. Návštěvnost měříme pomocí služby GoatCounter bez cookies. GoatCounter provozuje Martin Tournoij (Irsko), data ukládá na serverech Hetzner Online GmbH ve Finsku a v&nbsp;Německu. Právním základem je oprávněný zájem provozovatele (čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f) GDPR) znát anonymní statistiky návštěv. Aby opakovaná zobrazení stránek započítala jako jednu návštěvu, používá služba po dobu nejvýše 8&nbsp;hodin IP adresu a údaje o&nbsp;prohlížeči. Písma načítá z&nbsp;vlastního serveru, ne od Googlu.</li>
+  <li>Tento web (vozopis.cz) nepoužívá cookies ani reklamu. Cookies aplikace Vozopis (teď jen ukázka na demo.vozopis.cz) popisujeme níže. Návštěvnost měříme pomocí služby GoatCounter bez cookies. GoatCounter provozuje Martin Tournoij (Irsko), data ukládá na serverech Hetzner Online GmbH ve Finsku a v&nbsp;Německu. Právním základem je oprávněný zájem provozovatele (čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f) GDPR) znát anonymní statistiky návštěv. Aby opakovaná zobrazení stránek započítala jako jednu návštěvu, používá služba po dobu nejvýše 8&nbsp;hodin IP adresu a údaje o&nbsp;prohlížeči. Písma načítá z&nbsp;vlastního serveru, ne od Googlu.</li>
   <li>Web běží na službě GitHub Pages (GitHub, Inc.). Ta při každé návštěvě zpracovává vaši IP adresu kvůli provozu a bezpečnosti, podle <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">zásad GitHubu</a>. GitHub sídlí v&nbsp;USA. Předání se opírá o EU-US Data Privacy Framework, ve kterém je GitHub certifikován, a o standardní smluvní doložky schválené Evropskou komisí.</li>
   <li>Před zveřejněním ověřujeme, že držitel účtu smí za servis jednat, například kódem do datové schránky. Seznam autoservisů zobrazuje jen servisy, které o to samy požádaly: název, adresu, PSČ, kraj, případný telefon a rok zapojení. Servis může ulici skrýt, pak ukážeme jen obec. Aplikace je zveřejňuje i jako veřejná data (JSON). Servis svou volbu může kdykoli změnit. Po vypnutí může prohlížeč nebo jiná služba dál používat dříve načtený seznam z mezipaměti až jednu hodinu. Změna se nepromítne do kopií, které si ostatní sami pořídili.</li>
-  <li>Při otevření stránky se seznam načítá z&nbsp;muj.vozopis.cz. Do kontaktního formuláře běžné aplikace vede také odkaz z&nbsp;ukázkové verze. Při odeslání formuláře aplikace převezme zprávu, kontakt a případně jméno a název servisu. IP adresu při odeslání používá k&nbsp;omezení počtu zpráv. Provozovatel dostane e-mailem upozornění s odkazem do administrace, bez textu zprávy. Zprávu smažeme 12 měsíců po vyřízení.</li>
-  <li>Když nám napíšete e-mail, použijeme vaši adresu a zprávu jen k&nbsp;odpovědi a k&nbsp;případné domluvě o&nbsp;spolupráci. Smažeme je, až nebudou potřeba.</li>
+    <li>Když nám napíšete e-mail, použijeme vaši adresu a zprávu jen k&nbsp;odpovědi a k&nbsp;případné domluvě o&nbsp;spolupráci. Smažeme je, až nebudou potřeba.</li>
 </ul>
 
 <h2>Služba Vozopis (aplikace)</h2>
@@ -82,7 +81,7 @@
 <p>Úloha pro výmaz starých záznamů o přístupu, jejich IP adres a vyřízených zpráv je naplánovaná každou hodinu. Po skončení smlouvy vyřizuje vrácení a výmaz soukromých údajů zakázky provozovatel samostatně. Nejpozději do 180 dnů je smaže, i když si servis vyžádal jejich vrácení, s výjimkou údajů, které zákon vyžaduje uchovat. Podle podmínek uchováváme případné zálohy nejvýše 30 dnů a po obnově výmaz zopakujeme.</p>
 
 <h3>Cookies aplikace</h3>
-<p>Aplikace muj.vozopis.cz používá jen technické cookies nutné pro provoz: sessionid (přihlášení, 1 týden), csrftoken (ochrana formulářů, 1 rok) a messages (jednorázová hlášení, do zavření prohlížeče). Žádné měření návštěvnosti ani reklamu, proto se na souhlas neptáme.</p>
+<p>Aplikace Vozopis používá jen technické cookies nutné pro provoz: sessionid (přihlášení, 1 týden), csrftoken (ochrana formulářů, 1 rok) a messages (jednorázová hlášení, do zavření prohlížeče). Žádné měření návštěvnosti ani reklamu, proto se na souhlas neptáme.</p>
 
 <h2>Vaše práva</h2>
 <ul>
