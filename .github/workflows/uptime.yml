@@ -1,6 +1,6 @@
 # Availability check of the Vozopis sites. It lives in this public repo because Actions minutes are free here.
-# The demo (Render free plan) is checked hourly by the app repo's monitor; pinging it every 10 min
-# would keep it awake all month and use up the workspace's free instance hours.
+# The demo (Render free plan) is watched by UptimeRobot every 5 min, which keeps it awake; that fits the
+# 750 free instance hours only while it is the workspace's single service.
 # A failed run makes GitHub e-mail the repo owner. GitHub disables schedules after 60 days without a commit.
 name: uptime
 on:
